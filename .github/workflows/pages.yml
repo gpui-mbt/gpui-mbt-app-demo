@@ -31,11 +31,11 @@ jobs:
           core-version: 0.10.15+943464bfa
       - name: Update registry
         run: moon update
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - name: Build static web demo
         run: ./scripts/build_web.sh
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: web
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
